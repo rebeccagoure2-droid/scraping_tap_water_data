@@ -1,53 +1,25 @@
-utility,location,people_served
-Arkadelphia Waterworks,"Arkadelphia, AR",11855
-Batesville Water Utilities,"Batesville, AR",10177
-Bella Vista POA,"Bella Vista, AR",39970
-Benton Waterworks,"Benton, AR",30681
-Bentonville Water Utilities,"Bentonville, AR",51250
-Blytheville Waterworks,"Blytheville, AR",12981
-Bryant Waterworks,"Bryant, AR",19607
-Cabot Waterworks,"Cabot, AR",26770
-Camden Waterworks,"Camden, AR",13275
-Centerton Waterworks,"Centerton, AR",22018
-Central Arkansas Water,"Little Rock, AR",330667
-City Corporation,"Russellville, AR",29260
-Community Water System,"Greers Ferry, AR",17412
-Conway County Regional Water District,"Morrilton, AR",18973
-Conway Water System,"Conway, AR",64008
-El Dorado Waterworks,"El Dorado, AR",17932
-Fayetteville Waterworks,"Fayetteville, AR",105677
-Forrest City Waterworks,"Forrest City, AR",11691
-Fort Smith Water Utilities,"Fort Smith, AR",86209
-Grand Prairie Bayou 2 PWA,"Austin, AR",13032
-Grand Prairie Regional Water,"Stuttgart, AR",15153
-Harrison Waterworks,"Harrison, AR",17455
-Heber Springs Water System,"Heber Springs, AR",13465
-Hope Water Light Comm.,"Hope, AR",11500
-Hot Springs Utilities,"Hot Springs, AR",88909
-Hot Springs Village Waterworks,"Hot Springs Village, AR",14106
-Jacksonville Waterworks,"Jacksonville, AR",30481
-James Fork Regional Water District,"Greenwood, AR",11380
-Jonesboro Water System,"Jonesboro, AR",79889
-Kimzey Regional Water District,"Malvern, AR",12718
-Liberty Utilities,"Joplin, AR",43438
-Madison County Water Facilities Board,"Huntsville, AR",10750
-Magnolia Waterworks,"Magnolia, AR",11355
-Marion Waterworks,"Marion, AR",13032
-Mid-Arkansas Utilities PWA,"Cabot, AR",11148
-Mountain Home Waterworks,"Mountain Home, AR",18925
-Paragould Light Water & Cable,"Paragould, AR",31188
-Pea Ridge Waterworks,"Pea Ridge, AR",10820
-Rogers Water Utilities,"Rogers, AR",70878
-Salem Water Users Llc,"Benton, AR",16737
-Sardis Water Association,"Mabelvale, AR",13752
-Searcy Waterworks,"Searcy, AR",29366
-Siloam Springs Waterworks,"Siloam Springs, AR",20900
-Springdale Water Utilities,"Springdale, AR",95038
-Sw White County Water Association,"Searcy, AR",11950
-Texarkana Water Utilities,"Texarkana, AR",29233
-Tri-County Water Distbr District,"Russelville, AR",16671
-Van Buren Waterworks,"Van Buren, AR",22725
-Vilonia Waterworks,"Vilonia, AR",22730
-Ward Waterworks,"Ward, AR",12896
-Washington Water Authority WWA,"Farmington, AR",20140
-West Memphis Waterworks,"West Memphis, AR",23401
+contaminant,n_utilities__ahg,people_served__ahg,n_utilities,people_served
+Total trihalomethanes (TTHMs),570,2827749,572,2829859
+Haloacetic acids (HAA5),559,2811346,560,2811862
+Bromodichloromethane,540,2730149,546,2735912
+Dichloroacetic acid,508,2617012,532,2665351
+Chloroform,496,2584074,556,2787042
+Trichloroacetic acid,430,2409203,441,2493897
+Haloacetic acids (HAA9),159,2002068,159,2002068
+Dibromochloromethane,407,1794648,561,2737715
+Chromium (hexavalent),94,1588498,129,1860458
+"Radium, combined (-226 & -228)",290,1092510,379,1316766
+Chlorite,55,979143,62,1032949
+Nitrate & nitrite,148,896632,472,2301923
+Dibromoacetic acid,205,841702,217,977248
+Nitrate,109,457152,151,634917
+Bromoform,120,360973,188,516717
+Bromate,9,27681,9,27681
+Tetrachloroethylene (perchloroethylene),5,17348,5,17348
+Arsenic,9,13505,9,13505
+Chlorate,1,4877,83,1395542
+Cadmium,1,2824,6,19792
+Manganese,2,760,524,2644628
+Vinyl chloride,1,475,2,1657
+Heptachlor epoxide,1,473,1,473
+Bromochloromethane,1,412,4,3823

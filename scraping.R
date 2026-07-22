@@ -94,14 +94,14 @@ readr::write_csv(
   file = here("./processed/all-utilities-with-violations.csv")
 )
 readr::write_csv(
-  x = large_u_raw,
+  x = large_violation_u_raw,
   file = here("./processed/large-utilities-with-violations.csv")
 )
 readr::write_csv(
-  x = large_u_raw,
+  x = contaminant_above_health,
   file = here("./processed/contaminants-above-health-guidelines.csv")
 )
 readr::write_csv(
-  x = large_u_raw,
+  x = contaminant_above_legal,
   file = here("./processed/contaminants-above-legal-limits.csv")
 )
